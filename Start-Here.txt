@@ -1,0 +1,63 @@
+VESPER 1.2     |     INTERACTIVE WALLPAPERS     |     WINDOWS x64
+
+1. Close any earlier Vesper window if it is running. Extract the whole download.
+2. Open Vesper-1.2.exe as a regular user. This version uses your existing library.
+   The audio is included in this player. Existing packs gain sound too.
+3. Open the Themes folder in File Explorer. Select one or all three .vesper
+   files and drag them onto Vesper's window. You can also use Import themes.
+4. Try clicking inside the preview. Select Apply wallpaper when ready.
+   Vesper minimizes to the taskbar and runs on your primary display.
+   Click on empty parts of the desktop so you don't open desktop icons.
+5. Reopen Vesper from the taskbar to change themes. Stop detaches the live
+   wallpaper. Closing Vesper also stops it. Keep it running during playback.
+
+PEEP PARADE MINI
+The chicks are 60 percent smaller in both dimensions. They have shorter
+hops, new paths, a picnic garden, a gentle tune and chirp effects.
+Four little chicks walk through a flower garden. Click a chick to make it
+jump, change costume, and send up hearts. Click on the grass to drop crumbs
+and call them over. The pointer has a pink flower.
+
+EMBER VALE
+An original voxel landscape. Auto follows your computer's local clock.
+Morning light begins at 05:30. Day starts at 08:00. Evening begins at
+16:30. Sunset peaks around 18:00 to 18:30. Night settles in by 20:00.
+These are artistic times, independent of location and season. Try the
+Day, Sunset and Night controls or press 1 through 4 to change modes.
+Click clouds for a passing shower or stars for a meteor shower. The
+pointer is a mint pixel arrow with a gold sparkle.
+
+NIGHT SHIFT
+Click the monitor to cycle through a code editor, a local clock and an
+animated build log. It is a simulation. No code is run. Click the cat for
+hearts. The pointer has a pair of code brackets.
+
+POINTERS
+Cursor is on by default for these packs. The preview shows the
+design under your mouse. Applying it temporarily replaces the standard
+Windows arrow across apps. Text, resize and link cursors are unchanged.
+To keep the ordinary arrow, switch Cursor off before Apply wallpaper.
+To change a running theme, edit the switch and apply again. Stop or exit
+normally to restore the previous arrow. No pointer scheme is saved.
+If Windows closes the process abruptly, reapply your pointer scheme in
+Mouse Properties or sign out to reload your saved cursors.
+
+HELP
+The window opens maximized with per-monitor DPI scaling. If Explorer
+cannot drop files, use Ctrl+O or Import themes. Running the app elevated
+can interfere with dropping files from a regular Explorer window.
+Saved themes are under %LOCALAPPDATA%\VesperStudio\Themes.
+Export packages your current settings with the art and cursor. The app
+copies imported data, so you can move the original files afterward.
+A launch log is written to %LOCALAPPDATA%\VesperStudio\startup.log.
+The Windows program is unsigned. No installer or other engine is required.
+
+The original Bloodrush wallpaper is still included. It contains horror
+effects and enables sound in its preview. M and V control music and voice.
+Use Music and Effects to control the two audio layers separately.
+For the original eye, Voice + FX controls voices and effects together.
+The app renders to the active primary display size without changing
+Windows settings. Use your monitor's recommended resolution for native
+panel output. Pixel artwork retains its intentionally blocky appearance.
+Automated release tests exercised the player and pack format. Native
+Explorer integration and pointer replacement require Windows verification.
