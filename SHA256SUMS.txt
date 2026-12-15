@@ -1,0 +1,4 @@
+3ca44274beadcf4e8d874a48326d7d574600669ce3a361ece426f5de08e5a705  Vesper-1.2.exe
+0d6d8982b66ce375bb1887c4ee4be56ade40592ee462b8aee291455689179d6d  Themes/Ember-Vale.vesper
+a17e1e918c1d1a7d3ff384636b3aed21aea95dbf887d63742280ccbe1b19f56b  Themes/Night-Shift.vesper
+06af7af62a040da6ba8315ca10ee196f1c645e4231d4b4d145d648e772894e5e  Themes/Peep-Parade-Mini.vesper
