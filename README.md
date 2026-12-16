@@ -1,12 +1,16 @@
 # Vesper Wallpaper Studio
 
-**Windows x64 · 1.4.0 · Portable · Closed source**
+**Windows x64 · 1.5.1 · Portable · Closed source**
 
-[**Download Vesper with all wallpapers**](https://github.com/Fadi-ins/vesper-wallpaper-studio/releases/download/v1.4.0/Vesper-1.4.0-Windows-x64.zip) · [Release notes](https://github.com/Fadi-ins/vesper-wallpaper-studio/releases/tag/v1.4.0) · [SHA-256 checksums](SHA256SUMS.txt)
+[**Download Vesper with all wallpapers**](https://github.com/Fadi-ins/vesper-wallpaper-studio/releases/download/v1.5.1/Vesper-1.5.1-Windows-x64.zip) · [Release notes](https://github.com/Fadi-ins/vesper-wallpaper-studio/releases/tag/v1.5.1) · [SHA-256 checksums](SHA256SUMS.txt)
 
-Extract the whole ZIP and run **Vesper.exe** as a regular user. Keep **Themes** beside it. On a fresh install the library shows 15 choices, including the built-in Bloodrush wallpaper and its two extra presets. Close older versions before opening this build. Your saved library carries over.
+Extract the whole ZIP and run **Vesper.exe** as a regular user. Keep **Themes** beside it. A fresh installation includes 13 wallpapers. Older Bloodrush presets open the original built-in wallpaper. Close older versions before opening this build. Your saved library carries over.
 
-![Vesper showing Prism Beat with Halo selected, automatic startup and restore controls](Previews/Studio-14.png)
+## Performance
+
+Direct3D 11 accelerates the desktop wallpaper, preview and Studio controls. The **GPU** or **CPU** indicator shows the renderer in use. For display issues, select **Use software rendering** from the tray menu. The software renderer uses AVX2 on supported processors.
+
+Choose **Balanced** (15–30 fps), **Saver** (5–15 fps) or **Quality** (30–60 fps) in Studio or the tray. Balanced is the default. Vesper keeps the display at native resolution, reduces the frame rate when idle and pauses covered wallpapers. Saver pauses playback on battery.
 
 ## Get started
 
@@ -16,16 +20,15 @@ Extract the whole ZIP and run **Vesper.exe** as a regular user. Keep **Themes** 
 
 ### Add more wallpapers
 
-Copy a `.vesper` file into **Themes** beside the player. Vesper checks that folder when it opens and about every five seconds while running. It also accepts drag-and-drop and **Import themes**. Exact duplicates are skipped. Removing a packaged theme hides it from automatic discovery. Import it manually to bring it back.
+Copy a `.vesper` file into **Themes** beside the player. Vesper checks the folder at startup and watches for changes. Allow up to a minute for the backup scan. It also accepts drag-and-drop and **Import themes**. Exact duplicates are skipped. Removing a packaged theme hides it from automatic discovery. Import it manually to bring it back.
 
 | Separate download | Contents |
 | --- | --- |
-| [Windows player](https://github.com/Fadi-ins/vesper-wallpaper-studio/releases/download/v1.4.0/Vesper-1.4.0.exe) | The standalone app, built-in Bloodrush and the theme creator |
-| [All themes](https://github.com/Fadi-ins/vesper-wallpaper-studio/releases/download/v1.4.0/Vesper-All-1.4.vesper) | All 14 additional entries in one file, including the Iraq collection |
-| [Iraq collection](https://github.com/Fadi-ins/vesper-wallpaper-studio/releases/download/v1.4.0/Iraq-Forces.vesper) | Defence, Intelligence and Interior |
-| [Offline preview gallery](https://github.com/Fadi-ins/vesper-wallpaper-studio/releases/download/v1.4.0/Vesper-1.4.0-Previews.html) | Landscape and portrait frames plus the three new soundtracks |
+| [Windows player](https://github.com/Fadi-ins/vesper-wallpaper-studio/releases/download/v1.5.1/Vesper-1.5.1.exe) | The standalone app, built-in Bloodrush and the theme creator |
+| [All themes](https://github.com/Fadi-ins/vesper-wallpaper-studio/releases/download/v1.5.1/Vesper-All-1.5.1.vesper) | All 12 additional wallpapers in one file, including the Iraq collection |
+| [Iraq collection](https://github.com/Fadi-ins/vesper-wallpaper-studio/releases/download/v1.5.1/Iraq-Forces.vesper) | Defence, Intelligence and Interior |
 
-The ZIP already includes all the themes. The two collections use layers from Vesper 1.3.1. The new designs for Prism Beat, Sentinel and Night Shift need the 1.4 player. [Earlier releases](https://github.com/Fadi-ins/vesper-wallpaper-studio/releases)
+The ZIP already includes all the themes. Use the packs linked above for this release. Earlier packs in the repository may include legacy Bloodrush presets. The two collections use layers from Vesper 1.3.1. The new designs for Prism Beat, Sentinel and Night Shift require version 1.4 or later. [Earlier releases](https://github.com/Fadi-ins/vesper-wallpaper-studio/releases)
 
 ## Iraq collection
 
@@ -41,7 +44,7 @@ Each scene pairs a 3840 × 2160 background with pointer motion, an original scor
 | --- | --- | --- |
 | ![Spectrum bars and reflections](Previews/Prism-Bars.png) | ![Radial visualizer](Previews/Prism-Halo.png) | ![Layered wave visualizer](Previews/Prism-Wave.png) |
 
-[Download Prism Beat](https://github.com/Fadi-ins/vesper-wallpaper-studio/raw/refs/heads/main/Themes/Prism-Beat.vesper). Use the style button or the tray menu to change the layout. Clicking the wallpaper changes the style and palette together. **Theme** uses the included music. Choose **PC audio** before applying, or enable it from the tray, to follow apps playing through the default Windows output. Analysis runs locally in memory, uses no microphone and saves no recordings. Enable it again after restarting Vesper.
+[Download Prism Beat](https://github.com/Fadi-ins/vesper-wallpaper-studio/raw/refs/heads/main/Themes/Prism-Beat.vesper). Use the style button or the tray menu to change the layout. Clicking the wallpaper changes the style and palette together. **Theme** uses the included music. Choose **PC audio** and then **Apply wallpaper**, or enable it from the tray, to follow apps playing through the default Windows output. Analysis runs locally in memory, uses no microphone and saves no recordings. Enable it again after restarting Vesper.
 
 ## More interactive scenes
 
@@ -75,7 +78,7 @@ Drop a PNG or JPEG, click **Animate**, choose **Snow**, **Embers** or **Rain** a
 
 ## Build status
 
-The portable player is unsigned. All 32 automated release checks passed on Windows x64, including 4K rendering, audio, imports and two successive folder scans. Interactive checks of Explorer attachment, file drops, the notification area, sign-in, pointer restoration, live system counters and speaker loopback remain pending.
+The portable player is unsigned. All 45 automated release tests passed on Windows x64.
 
 [Quick guide](Start-Here.txt) · [Third-party notices](Notices.txt) · [Report a problem](https://github.com/Fadi-ins/vesper-wallpaper-studio/issues)
 

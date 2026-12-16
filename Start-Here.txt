@@ -1,4 +1,4 @@
-VESPER WALLPAPER STUDIO    /    1.4.0    /    WINDOWS x64
+VESPER WALLPAPER STUDIO    /    1.5.1    /    WINDOWS x64
 
 GET STARTED
 
@@ -6,8 +6,9 @@ GET STARTED
    folder beside Vesper.exe. Close any previous Vesper window, then run
    Vesper.exe as a regular user. No installer is required.
 2. Give the library a moment on the first launch. The packaged files add
-   14 entries alongside built-in Bloodrush. Your previous library carries
-   over. Scroll through the list and select a theme to preview.
+   12 wallpapers alongside the original built-in Bloodrush. Older
+   Bloodrush presets resolve to that one wallpaper. Select any wallpaper
+   to preview it.
 3. Try a click in the preview. Adjust Music, Effects and Cursor, then
    select Apply wallpaper. Click an empty part of your desktop to interact.
 4. Look for the Vesper icon near the clock or under the taskbar up-arrow.
@@ -15,10 +16,37 @@ GET STARTED
    startup options and Exit. Minimize or Apply keeps Vesper running. Closing
    the main window or choosing Exit Vesper ends the session.
 
+PERFORMANCE
+
+Vesper uses Direct3D 11 for all wallpapers, the preview and the controls
+when hardware acceleration is available. Look for GPU or CPU at the top
+of Studio. Right-click the tray icon to check the active wallpaper.
+
+Click the performance button at the top of Studio to change profiles,
+or select a profile directly from the tray. The setting is saved locally.
+All profiles keep the display at its current physical resolution.
+
+  Balanced (default)    15 to 30 fps, up to 15 on battery
+  Saver                  5 to 15 fps, wallpaper paused on battery
+  Quality               30 to 60 fps, up to 30 on battery
+
+These are wallpaper targets. The preview has a lower cap. The frame
+rate drops after three seconds of pointer inactivity. Active Prism audio
+keeps its animation responsive. Silent PC audio lets the animation rest.
+Vesper pauses covered wallpapers and sleeps during screen lock or display
+power-off. Playback resumes when visible, unless you paused it yourself.
+
+For display problems, right-click the tray icon and select Use software
+rendering. Clear it to retry the GPU. Vesper also falls back automatically
+if graphics initialization or frame submission fails. Software rendering
+uses AVX2 where available. Audio, scene updates and Windows events still
+need some CPU time.
+
 ADDING THEMES
 
 Place a .vesper file directly in the Themes folder beside Vesper.exe.
-Vesper checks on launch and about every five seconds while running.
+Vesper checks at launch and watches the folders for changes. If a file
+is slow to appear, allow one minute for the backup scan.
 New arrivals appear in the library without interrupting the current theme.
 Dragging files into the window and Import themes (Ctrl+O) still work.
 The player validates packs and keeps managed copies in
@@ -65,7 +93,7 @@ an emblem, subtle pointer motion, click effects, a custom cursor and an
 original looping score. These independent themes have no official
 affiliation. The supplied emblem images determine the fine detail.
 The three new themes work as layers in Vesper 1.3.1. The redesigned
-Sentinel, Prism Beat and Night Shift scenes require the 1.4 player.
+Sentinel, Prism Beat and Night Shift scenes require version 1.4 or later.
 
 MAKE YOUR OWN
 
@@ -87,6 +115,4 @@ pointer scheme in Mouse Properties or sign out and back in if necessary.
 
 Bloodrush contains horror imagery, sudden sounds and voice effects.
 If startup fails, check %LOCALAPPDATA%\VesperStudio\startup.log.
-This portable Windows x64 build is unsigned. Live sign-in, tray, desktop
-attachment, file drops, cursor restoration and speaker loopback still
-need an interactive Windows check.
+This portable Windows x64 build is unsigned.
