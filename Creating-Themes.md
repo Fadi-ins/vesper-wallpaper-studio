@@ -1,8 +1,21 @@
 # Creating a Vesper theme
 
+## Add a theme in Vesper 1.4
+
+Place a .vesper file directly in the **Themes** folder beside **Vesper.exe**.
+The player scans on launch and checks for additions about every five seconds.
+You can also drag a file into the window or choose **Import themes**. Vesper
+keeps its own validated copy. The original stays in place. Removing a bundled
+theme in Vesper hides it from future scans. Drag it in again to bring it back.
+
+Theme files contain data only. They cannot change sign-in settings or turn on
+PC audio. Use original or licensed artwork, a seamless soundtrack, a distinct
+click sound and a cursor. Test wide and portrait layouts and both audio toggles.
+The three Iraq themes use the existing 1.3.1 layers format.
+
 ## Make a wallpaper from a picture
 
-1. Open Vesper 1.3.1 and drag a PNG or JPEG into the window.
+1. Open Vesper 1.3.1 or later and drag a PNG or JPEG into the window.
 2. Select the picture and press **Animate**. Choose **Snow**, **Embers** or **Rain**. Each style includes a cursor, a soundtrack and a click effect.
 3. Click the preview to try it. Turn Music, Effects or Cursor off if you prefer.
 4. Press **Export**, give the file a new name, and save it outside the managed library. The exported theme is added to the library automatically when space is available. The original photo stays in the list.
