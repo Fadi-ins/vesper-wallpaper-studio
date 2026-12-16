@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "themes": [
+    { "name": "Torment", "kind": "bloodrush", "level": 3, "music": true, "voice": false },
+    { "name": "Inferno", "kind": "bloodrush", "level": 4, "music": true, "voice": true }
+  ]
+}
