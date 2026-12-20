@@ -1,10 +1,20 @@
 # Vesper Wallpaper Studio
 
-**Windows x64 · 1.5.1 · Portable · Closed source**
+**Windows x64 · 1.8.7 · Portable · Closed source**
 
-[**Download Vesper with all wallpapers**](https://github.com/Fadi-ins/vesper-wallpaper-studio/releases/download/v1.5.1/Vesper-1.5.1-Windows-x64.zip) · [Release notes](https://github.com/Fadi-ins/vesper-wallpaper-studio/releases/tag/v1.5.1) · [SHA-256 checksums](SHA256SUMS.txt)
+[**Download Vesper for Windows x64**](https://github.com/Fadi-ins/vesper-wallpaper-studio/releases/download/v1.8.7/Vesper-1.8.7-Windows-x64.zip) · [Release notes](https://github.com/Fadi-ins/vesper-wallpaper-studio/releases/tag/v1.8.7) · [SHA-256 checksums](SHA256SUMS.txt)
 
 Extract the whole ZIP and run **Vesper.exe** as a regular user. Keep **Themes** beside it. A fresh installation includes 13 wallpapers. Older Bloodrush presets open the original built-in wallpaper. Close older versions before opening this build. Your saved library carries over.
+
+## Original 4K images
+
+Open **Discover** and choose a collection. Browse 1,661 originals from Wikimedia Commons, Poly Haven and Agundur. Vesper checks the listed resolution when it downloads the file. Availability depends on the source.
+
+- **Use as wallpaper** applies a still image without adding effects.
+- **Save original** keeps the unmodified JPG or PNG and a credit file in Pictures / Vesper.
+- **Interactive** opens the 56 styles with motion and sound, including the seven Anime packs. No character files met the free 4K requirements for this release. Arts is unchanged.
+
+![The eight collections and Arts](Previews/1.8.7/Collections.png)
 
 ## Performance
 
@@ -22,21 +32,17 @@ Choose **Balanced** (15–30 fps), **Saver** (5–15 fps) or **Quality** (30–6
 
 Copy a `.vesper` file into **Themes** beside the player. Vesper checks the folder at startup and watches for changes. Allow up to a minute for the backup scan. It also accepts drag-and-drop and **Import themes**. Exact duplicates are skipped. Removing a packaged theme hides it from automatic discovery. Import it manually to bring it back.
 
-| Separate download | Contents |
-| --- | --- |
-| [Windows player](https://github.com/Fadi-ins/vesper-wallpaper-studio/releases/download/v1.5.1/Vesper-1.5.1.exe) | The standalone app, built-in Bloodrush and the theme creator |
-| [All themes](https://github.com/Fadi-ins/vesper-wallpaper-studio/releases/download/v1.5.1/Vesper-All-1.5.1.vesper) | All 12 additional wallpapers in one file, including the Iraq collection |
-| [Iraq collection](https://github.com/Fadi-ins/vesper-wallpaper-studio/releases/download/v1.5.1/Iraq-Forces.vesper) | Defence, Intelligence and Interior |
-
-The ZIP already includes all the themes. Use the packs linked above for this release. Earlier packs in the repository may include legacy Bloodrush presets. The two collections use layers from Vesper 1.3.1. The new designs for Prism Beat, Sentinel and Night Shift require version 1.4 or later. [Earlier releases](https://github.com/Fadi-ins/vesper-wallpaper-studio/releases)
+Use **Software update** to check for a new Windows ZIP. The daily check can be switched off. [Earlier releases](https://github.com/Fadi-ins/vesper-wallpaper-studio/releases) remain available.
 
 ## Iraq collection
 
-| [Defence](https://github.com/Fadi-ins/vesper-wallpaper-studio/raw/refs/heads/main/Themes/Iraq-Defence.vesper) | [Intelligence](https://github.com/Fadi-ins/vesper-wallpaper-studio/raw/refs/heads/main/Themes/Iraq-Intelligence.vesper) | [Interior](https://github.com/Fadi-ins/vesper-wallpaper-studio/raw/refs/heads/main/Themes/Iraq-Interior.vesper) |
-| --- | --- | --- |
-| ![Defence emblem against a bronze backdrop](Previews/Iraq-Defence.png) | ![Intelligence emblem with teal contours](Previews/Iraq-Intelligence.png) | ![Interior emblem in a blue and gold frame](Previews/Iraq-Interior.png) |
+| Defence | Intelligence |
+| --- | --- |
+| ![Defence](Previews/1.8.7/Iraq-Defence.jpg) | ![Intelligence](Previews/1.8.7/Iraq-Intelligence.jpg) |
+| **Interior** | **ICTS** |
+| ![Interior](Previews/1.8.7/Iraq-Interior.jpg) | ![ICTS](Previews/1.8.7/Iraq-ICTS.jpg) |
 
-Each scene pairs a 3840 × 2160 background with pointer motion, an original score, click effects and an optional cursor. These designs are independent tributes with no official affiliation. Fine emblem detail depends on the original images.
+The four included scenes place الله to the right of the emblem and اكبر to the left. Each has a distinct cinematic score by [Kevin MacLeod](https://incompetech.com/), excerpted and looped under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See Notices.txt in the ZIP for track credits. These independent designs have no official affiliation.
 
 ## Prism Beat
 
@@ -66,20 +72,15 @@ Each scene pairs a 3840 × 2160 background with pointer motion, an original scor
 | ![A shooting star above a moonlit lake](Previews/Ember-Vale.png) | ![A cat beside a retro monitor](Previews/Night-Shift.png) |
 | Watch daylight change with your computer clock. Click clouds for rain and stars for meteors. | Switch between code, clock and build views in a darker workspace. Click the cat for hearts. |
 
-## Make your own
+## Display and audio
 
-Drop a PNG or JPEG, click **Animate**, choose **Snow**, **Embers** or **Rain** and select **Export**. The [theme guide](Creating-Themes.md) covers motion paths, click responses, custom audio, sprites and pointers. GIFs also work as animated imports.
-
-## Display, sound and cursor
-
-- Vesper uses the primary display’s current physical pixel dimensions. Night Shift retains its pixel-art grid.
-- Adjust **Music** and **Effects** separately. In Bloodrush, **Voice + FX** controls voices and effects together. Bloodrush contains horror imagery and sudden sounds.
-- **Cursor** temporarily changes the Windows arrow across applications. Turn it off before applying to keep your normal pointer. Stop or exit normally to restore it.
+- Vesper uses the primary display’s current physical pixel dimensions and keeps your Windows pointer. Night Shift retains its pixel-art grid.
+- Adjust **Music** and **Effects** independently or add your own sounds. In Bloodrush, **Voice + FX** controls voices and effects together. Bloodrush contains horror imagery and sudden sounds.
 
 ## Build status
 
-The portable player is unsigned. All 45 automated release tests passed on Windows x64.
+The portable player is unsigned. The Windows x64 release passed 83 offline tests. A separate live test downloaded a preview and full original from each of the seven populated collections.
 
-[Quick guide](Start-Here.txt) · [Third-party notices](Notices.txt) · [Report a problem](https://github.com/Fadi-ins/vesper-wallpaper-studio/issues)
+The ZIP includes the quick guide, theme guide and third-party notices. [Report a problem](https://github.com/Fadi-ins/vesper-wallpaper-studio/issues)
 
 This repository contains public distribution files. Vesper's application source stays private.
