@@ -1,20 +1,212 @@
-VESPER WALLPAPER STUDIO    /    1.5.1    /    WINDOWS x64
+VESPER WALLPAPER STUDIO    /    1.9.0 IRAQ LIVE    /    WINDOWS x64
+
+IRAQ LIVE
+
+This unsigned build includes 17 Iraq Live wallpapers alongside the
+standard collection. The originals keep their own library IDs. Look
+for names ending in Live to use the time and weather controls.
+
+Choose a Live theme and click the phase between −15 and +15 to select
+dawn, day, dusk or night. The step buttons adjust a fixed time in UTC by
+15 minutes. Click Now to follow the real sun at the scene again.
+
+Click the weather button to select clear, rain, snow, dust or Auto.
+Fixed · Rain gives continuous rain, even offline. Auto follows Live
+weather when enabled or uses the theme default. A fixed weather choice
+skips weather requests for that wallpaper.
+
+Click Apply wallpaper to keep both choices on the desktop. Restoring the
+last wallpaper also restores these choices. A fixed phase or clock time
+holds the lighting while the animation continues. Resetting the time to
+Now leaves the weather alone. Export keeps the original theme settings.
+
+Now uses the scene coordinates and the computer's UTC clock offline.
+The points represent landmarks or surrounding areas. During Day, Basra
+and Tigris keep late afternoon light, Dukan Lake stays in cool morning
+light and Marsh Night stays at blue hour. The original photos set these
+limits. The clock still follows all four phases.
+
+Live weather starts off. The switch applies across Live themes. With it
+on, Vesper sends the coordinates in the visible scene to Open-Meteo for
+precipitation and dust. Vesper does not look up your location. As with
+any direct HTTPS request, the provider can see the connection's IP address.
+Responses are kept in memory for 30 minutes. When the connection is lost
+or a request fails, the static weather in the theme takes over. All 17
+Live themes default to clear. Paused or covered scenes do not poll.
+
+Weather data by Open-Meteo.com   https://open-meteo.com/
+Air quality by the Copernicus Atmosphere Monitoring Service (CAMS).
+See Notices.txt for data, photograph and recording credits.
 
 GET STARTED
 
 1. Extract the entire ZIP to a folder you want to keep. Leave the Themes
    folder beside Vesper.exe. Close any previous Vesper window, then run
    Vesper.exe as a regular user. No installer is required.
-2. Give the library a moment on the first launch. The packaged files add
-   12 wallpapers alongside the original built-in Bloodrush. Older
-   Bloodrush presets resolve to that one wallpaper. Select any wallpaper
-   to preview it.
-3. Try a click in the preview. Adjust Music, Effects and Cursor, then
+2. Give the library a moment on the first launch. The standard ZIP adds
+   12 wallpapers and this build adds 17 more. Bloodrush is built into
+   the app. Older Bloodrush presets resolve to that one wallpaper.
+   Select any wallpaper to preview it.
+3. Try a click in the preview. Adjust Music and Effects, then
    select Apply wallpaper. Click an empty part of your desktop to interact.
 4. Look for the Vesper icon near the clock or under the taskbar up-arrow.
    Click to reopen. Right-click for Pause, Resume, Stop, Apply last wallpaper,
    startup options and Exit. Minimize or Apply keeps Vesper running. Closing
    the main window or choosing Exit Vesper ends the session.
+
+4K ORIGINALS AND INTERACTIVE PACKS
+
+Open Discover and choose a collection. Outside Arts, use an original
+at its listed resolution with Use as wallpaper. No scene creation or
+effects are needed. Save original keeps the unmodified JPG or PNG and
+a credit file under Pictures / Vesper. The first download requires
+internet access. Use the Credits button to find the source again.
+
+Select Interactive for the 56 motion and audio styles. Original packs
+opens the earlier collection. Anime contains interactive illustrations.
+Character originals are listed only with verified free 4K permissions.
+Arts is unchanged. Organizers offers untouched textures as originals.
+Choose Interactive there for the desktop layouts.
+
+Defence, Intelligence, Interior and ICTS have updated flag lettering
+and different cinematic orchestral scores. Existing copies are recognized.
+
+VESPER SOFTWARE UPDATE
+
+Choose Software update below the theme drop area or right-click the
+Vesper tray icon. Check now looks for the latest stable Windows version
+on GitHub. When an update is available, choose Download update in the
+library or Download Vesper update in the tray. Vesper shows progress
+and verifies the download. You can cancel while it is downloading.
+
+Check daily is on by default. Vesper starts a check before showing the
+studio when 24 hours have passed since the last attempt. A slow or
+offline connection lets you keep working. The check also runs once per
+24 hours if Vesper stays open. To retry after a failure, use Check now.
+Turn off Check daily to check only when you choose.
+
+Select Install and restart when ready. Later returns to the library.
+Choose Update ready to return to the offer during this session. If you
+exit without installing, download the update again when you return.
+
+The player updates in its existing folder. Your taskbar pin, sign-in
+shortcut, themes and settings keep working at the same location. A .bak
+copy of the previous player stays beside the new EXE. You need write
+access to this folder. For manual updates, choose View release.
+Theme downloads in Discover have their own schedule.
+
+4K PHOTO LIBRARIES
+
+Open Edition includes two offline photo examples. Try Kalaloch Surf and
+Blacktail Deer Plateau under My library.
+
+1. Open Discover and select 4K libraries. Choose Wikimedia Commons or ESO,
+   or browse both. Search by title, photographer or subject. The local
+   index has 2,157 options. Nine previews are included for offline browsing.
+2. Open a picture. Use Play preview to try the music and click effects.
+   The preview uses a smaller image. Select View original and image credits
+   for the complete credit and an optional link to the source website.
+3. Select Create interactive theme. Vesper downloads the original library
+   file, checks its dimensions, crops a 16:9 frame and creates a 3840 by
+   2160 theme on this computer. Apply it or export a portable .vesper.
+   Credits are available from the library even when offline.
+
+To use your own photos, choose AI Creator, pick the image, then choose
+Render 4K from photo. No account or internet access is needed. Use a
+landscape image at least 3840 by 2160 pixels. Enter a subject such as
+coast, mountain, river, bird, night, winter, garden, city or forest to
+guide the effect. Leave it blank for automatic selection.
+
+The monitor stays at its native resolution. Portrait or ultrawide
+displays will show a different crop. Vesper keeps the Windows pointer
+in all themes. The nine sound sets are free recordings selected by scene.
+Photo browsing requests visible previews from the selected libraries.
+An unavailable or changed source may prevent creation. Existing installed
+themes continue to work offline.
+
+COLLECTIONS AND ARTS
+
+Choose Discover for nine illustrated collections. Dark Minimal contains
+Obsidian Silk, Carbon Orbit and Lunar Dunes. Try each with Effects on.
+Open Arts, then Nature themes for the signed landscape packs.
+Choose Arts, then All artworks. Browse 6,148 artworks from the
+National Gallery of Art, Washington. Type an artist, title, year or NGA
+object number to filter the grid. Try "Homer" or "Winter Harmony".
+Use the mouse wheel, arrow keys or Surprise me to move between pages.
+Press Escape to go back, clear your search or return to Discover.
+
+Select an artwork and choose Play preview. Click in the picture to try
+the interaction. Music and Effects work independently. Stop preview
+returns to the original picture. Neither action changes your desktop.
+
+Create interactive theme fetches the high-resolution JPEG from api.nga.gov,
+pairs recordings with motion layers locally and adds the result to My library.
+Choose Apply wallpaper to set it or Export to save a portable .vesper.
+Installed themes play offline. My library holds 512 imports at a time.
+
+The catalog and nine featured previews are built in. Opening pages requests
+visible previews from the museum. Search runs locally. No account or AI key
+is required. The public collection can change, so availability may vary.
+Categories are assigned automatically and some artworks may be misfiled.
+Each theme uses one of nine motion and sound sets. Vesper adapts the
+palette, motion paths and timing to the selected artwork.
+Vesper crops to fill the screen and renders at its native resolution.
+The 4K source image can look softer on larger or unusually wide screens.
+
+DISCOVER
+
+Choose Discover, then All themes. Select a category such as Sports and
+open a card to view its screenshot, interaction tips and download size.
+Download theme adds the verified file and opens the interactive preview.
+Choose Apply wallpaper when ready. Press Escape to go back.
+
+With Daily theme check on, Vesper checks the public Fadi-ins GitHub Themes
+catalog once per 24 hours while running. Automatic checks wait during
+metered use, power saving, screen lock and detected full-screen sessions.
+Use Check themes for a manual refresh. Turn off Daily theme check for
+manual checks. GitHub receives normal HTTPS requests for the index and
+requested theme files. No Git installation or GitHub account is needed.
+
+Vesper updates installed catalog themes only. New choices appear without
+installing them. A running wallpaper keeps playing until the next Apply
+or restore. A download must pass signature, size, hash, pack and rendering
+checks. Previously installed themes and cached previews work offline.
+
+CREATE FROM AN IMAGE
+
+Select AI Creator and choose a photo. Leave the direction blank to use
+the built-in instructions or add a preference like "slow, soft blue
+reflections and light rain".
+
+1. Paste a Google AI Studio key in the masked field. To find your key,
+   choose Set up Gemini key, then Open Google AI Studio. You can also
+   paste and save the key directly in that setup window.
+2. Select Send to Gemini + 4K. Remember key is checked by default.
+   Vesper saves the key in Windows Credential Manager for your account
+   when you send. Clear the box first for one-time use.
+3. Next time the saved key works automatically. To change or remove it,
+   choose Manage Gemini key or Discover > Gemini key settings. Use a
+   different key once leaves the saved key intact. Vesper can also use
+   GEMINI_API_KEY when there is no saved key.
+
+Only Send to Gemini + 4K sends Google the instructions, your optional
+direction and a JPEG preview up to 768 pixels on the long edge. The
+original file stays on this PC. Free usage depends on your
+account and quota. Google may use free-tier input for product improvement.
+Paid projects can incur charges. Avoid sending confidential images.
+
+Gemini picks the subject, scene, motion, weather and accent. Vesper
+crops the original around the subject, renders a 3840 x 2160 background
+and adds interaction and recorded audio locally. Smaller crops are
+marked 4K Upscaled. Enlargement cannot recover missing detail.
+
+Create locally works offline at the original size with preset keywords.
+Render 4K from photo works offline for photos at least 3840 x 2160.
+Select Export to save a portable .vesper. This includes the image, so
+check it before sharing. The creator uses Windows image codecs
+and the first frame for animated inputs. Maximum 8192 pixels per side,
+36 MP, 64 MiB input. Display rendering stays native. Source pixels and
+the aspect ratio of your image determine visible detail and cropping.
 
 PERFORMANCE
 
@@ -52,7 +244,7 @@ Dragging files into the window and Import themes (Ctrl+O) still work.
 The player validates packs and keeps managed copies in
 %LOCALAPPDATA%\VesperStudio\Themes. Exact duplicates are skipped.
 Remove hides a packaged entry from future scans. Import it manually to
-restore it. Each pack can hold 16 entries. The library holds 128 imports.
+restore it. Each pack can hold 16 entries. The library holds 512 imports.
 
 START WITH WINDOWS
 
@@ -67,11 +259,15 @@ before moving it, then enable it again at the new location.
 
 PRISM BEAT
 
-Use the style button to cycle Bars, Halo and Wave. Clicking the scene
-also changes the palette. Theme uses the bundled track. Select PC audio
-then Apply wallpaper to follow music, games, video and other apps playing
-through the default Windows output. You can also toggle Follow PC audio
-this session and Next Prism style from the tray while Prism is active.
+Use the two buttons beside PC audio in the Vesper panel to choose your
+design (Bars, Halo or Wave) and colors (Rainbow, Cool or Warm). Click
+Apply wallpaper to use both choices. Clicking the desktop or preview
+triggers a brief pulse and sound while keeping your design and colors.
+
+Theme uses the bundled track. Select PC audio then Apply wallpaper to
+follow music, games, video and other apps playing through the default
+Windows output. You can also toggle Follow PC audio this session from
+the tray while Prism is active.
 Vesper checks for output changes. Sound sent to a separate device or
 excluded from the Windows mix may be unavailable. Silent playback lets
 the display settle. Playback analysis stays in memory. There is no
@@ -89,8 +285,7 @@ thread and timing graphs. Click to cycle code, clock and build views.
 IRAQ COLLECTION
 
 Defence, Intelligence and Interior each include a 3840 x 2160 background,
-an emblem, subtle pointer motion, click effects, a custom cursor and an
-original looping score. These independent themes have no official
+an emblem, subtle pointer motion, click effects and looping recordings. These independent themes have no official
 affiliation. The supplied emblem images determine the fine detail.
 The three new themes work as layers in Vesper 1.3.1. The redesigned
 Sentinel, Prism Beat and Night Shift scenes require version 1.4 or later.
@@ -108,11 +303,33 @@ Vesper adapts to display changes. Night Shift keeps its pixel-art grid.
 Choose the recommended screen resolution in Windows for native output.
 Wallpaper playback pauses when a maximized or full-screen app covers it.
 
-Cursor temporarily changes the standard Windows arrow across apps.
-Switch it off before Apply wallpaper to keep your normal arrow. Stop or
-exit normally to restore it. After a forced shutdown, reapply the saved
-pointer scheme in Mouse Properties or sign out and back in if necessary.
+Vesper leaves your Windows pointer unchanged. Hover, parallax and clicks
+still work. If you are upgrading, exit the older version from its tray menu
+first so it can restore the Windows pointer.
 
-Bloodrush contains horror imagery, sudden sounds and voice effects.
+PERSONAL SOUNDS
+
+Select a theme, open Sounds (Ctrl+M), and choose Add background music or
+Add click sound. Try WAV, MP3, FLAC, Ogg Vorbis or AAC in M4A or ADTS.
+Use a file up to 128 MiB and music up to ten minutes. Clicks use up to
+the first audible second. Background music loops. The click plays once
+when added. Use My sounds to replay it or restore either default.
+
+The preview uses your changes immediately. Choose Apply wallpaper to
+update desktop playback. Personal sounds stay on this PC in
+%LOCALAPPDATA%\VesperStudio\Sounds and are excluded from theme exports.
+Bloodrush keeps its original voice responses alongside an optional
+personal click. Voice + FX controls both.
+
+CLICK SOUNDS
+
+Click sounds last at most one second. Repeated clicks replace the last
+cue. Drawings and nature use recorded sounds. Digital and monochrome
+designs use short electronic cues. In AI Creator, type "monochrome",
+"neon" or "digital art" to request that style of sound.
+
+Bloodrush keeps its original horror imagery, music, spoken lines and
+sudden five-hit effect. Its sounds can run longer. Turn Voice + FX off
+to silence its voices and hit responses while leaving Music on.
 If startup fails, check %LOCALAPPDATA%\VesperStudio\startup.log.
 This portable Windows x64 build is unsigned.
